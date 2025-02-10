@@ -1,1 +1,3 @@
-Coming Soon: A detailed installation guide will be available in ``INSTALL.md``.
+###Coming Soon: 
+
+A detailed installation guide will be available in ``INSTALL.md``.
